@@ -223,6 +223,18 @@ InShort stays a satellite product. The locked target is publish-only GHCR images
 
 AI Biz is the AI-first workspace Product. See [ADR 0008](../adr/0008-ai-biz-workspace-product.md), [ADR 0009](../adr/0009-ai-biz-github-slug.md), and [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md). Repo: [ai-biz](https://github.com/Data-Biz-AI-Consultancy/ai-biz). It owns Mail, Calendar, CRM, and Marketing abstractions, with adapters behind them. CRM talks to CDB. Marketing owns the public CGE product surface. Buffer stays a channel adapter behind CGE. Private CGE runtime stays in Regia. Data talks to DAPP. The personal instance is deployed by Regia onto Hetzner from a pinned `:vX.Y.Z` image. The repository stays private until a LICENSE is added.
 
+### AI Biz packaging study: Nextcloud All-in-One
+
+[Nextcloud All-in-One](https://github.com/nextcloud/all-in-one#architecture-overview) is a packaging blueprint worth studying for AI Biz. It treats a workplace suite as one installable system:
+
+- a small control plane that installs, wires, updates, backs up, and health-checks the stack
+- a core stack that comes up together
+- optional built-in services that stay off until enabled
+- community add-ons that extend the suite
+- one public domain for the whole instance
+
+AI Biz studies that suite shape. Macro stays the workspace-map inspiration. The locked Data Biz split stays in place: product repos publish images, Regia deploys pinned releases, and satellite products such as CDB, DAPP, and InShort stay in their own repos. The distinctive AI Biz bet is to make an integrated service suite AI-native, with HTTP/OpenAPI and MCP on every block. This note records a study target and leaves the locked product and deploy model unchanged.
+
 ## Source-tree rule
 
 Whatever stays in Regia is private and proprietary to Data Biz. Operator JSON, personas, brand prompts, CRM lead prompts, and almost all non-markdown stay in Regia. Reusable public product documentation lives in AI Biz as markdown. AI Biz stays private until [OD-3](open-decisions.md) chooses a LICENSE; the visibility flip is a later operator step. Satellite products keep their own reusable code: CDB specs go to `cdb`, the data plane stays in DAPP, and the newsletter stays in InShort. AI Biz is the home for reusable workspace-product documentation, not a dump of operator runtime files.
