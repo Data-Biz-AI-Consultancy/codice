@@ -78,7 +78,7 @@ Success criterion: shared operator skills have one home, and product runbooks st
 
 ## Later — AI Biz workspace product
 
-This work sits outside Phases 1 through 6. The repository [ai-biz](https://github.com/Data-Biz-AI-Consultancy/ai-biz) exists and is public. A LICENSE is still required; [OD-3](open-decisions.md) stays open.
+This work sits outside Phases 1 through 6. The repository [ai-biz](https://github.com/Data-Biz-AI-Consultancy/ai-biz) exists and is public. A LICENSE is still required; [OD-3](open-decisions.md) stays open. Product docs: [https://data-biz-ai-consultancy.github.io/ai-biz/](https://data-biz-ai-consultancy.github.io/ai-biz/).
 
 - Follow the product CI/CD contract from day one
 - Add a LICENSE when [OD-3](open-decisions.md) chooses the license
