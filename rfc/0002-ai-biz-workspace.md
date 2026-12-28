@@ -3,7 +3,7 @@
 - Status: Accepted
 - Date: 2026-12-23
 - Accepted: 2026-12-24
-- Related: [ADR 0001](../adr/0001-repo-classes.md), [ADR 0002](../adr/0002-dapp-den-split.md), [ADR 0003](../adr/0003-product-image-contract.md), [ADR 0004](../adr/0004-oss-and-rename-deferred.md), [ADR 0005](../adr/0005-codice-repo.md), [ADR 0006](../adr/0006-nexus-operator-monolith.md), [ADR 0008](../adr/0008-ai-biz-workspace-product.md), [ADR 0009](../adr/0009-ai-biz-github-slug.md), [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md), [OD-3](../docs/open-decisions.md), [OD-4](../docs/open-decisions.md), [OD-8](../docs/open-decisions.md), [OD-10](../docs/open-decisions.md)
+- Related: [ADR 0001](../adr/0001-repo-classes.md), [ADR 0002](../adr/0002-dapp-den-split.md), [ADR 0003](../adr/0003-product-image-contract.md), [ADR 0004](../adr/0004-oss-and-rename-deferred.md), [ADR 0005](../adr/0005-codice-repo.md), [ADR 0006](../adr/0006-nexus-operator-monolith.md), [ADR 0008](../adr/0008-ai-biz-workspace-product.md), [ADR 0009](../adr/0009-ai-biz-github-slug.md), [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md), [ADR 0012](../adr/0012-ai-biz-product-structure.md), [ADR 0013](../adr/0013-ai-biz-aggregator-usp.md), [RFC 0003](0003-ai-biz-product-structure.md), [RFC 0004](0004-ai-biz-aggregator-usp.md), [OD-3](../docs/open-decisions.md), [OD-4](../docs/open-decisions.md), [OD-8](../docs/open-decisions.md), [OD-10](../docs/open-decisions.md)
 
 ## Summary
 
@@ -25,7 +25,7 @@ Data Biz already has satellite products that cover parts of that map:
 
 The locked model is three private nodes: La Passione, Regia, and Den. Product repos publish GHCR images and leave host deploy to a controller. Regia consumes satellites over HTTP or by pulling GHCR images. New non-node repos are OSS-by-default. A LICENSE is required before any visibility change. The default OSS license is still [OD-3](../docs/open-decisions.md).
 
-The personal instance uses Gmail and Proton.me as first mail adapters, and Google Calendar as the first calendar adapter. Those adapters serve the owner's personal instance. The product identity is the Mail and Calendar abstractions.
+The personal instance uses Gmail and Proton.me as first mail adapters, and Google Calendar as the first calendar adapter. Those adapters serve the owner's personal instance. The product identity is the Mail client and Calendar client abstractions.
 
 ## Proposal
 
@@ -55,8 +55,8 @@ flowchart TB
       ui["AI Biz UI: optional"]
       http["HTTP / OpenAPI"]
       mcp["MCP"]
-      mail["Mail"]
-      calendar["Calendar"]
+      mail["Mail client"]
+      calendar["Calendar client"]
       crm["CRM"]
       marketing["Marketing"]
       cge["CGE"]
@@ -68,13 +68,13 @@ flowchart TB
     dapp["DAPP"]
   end
 
-  subgraph mailAdapters ["Mail adapters"]
+  subgraph mailAdapters ["Mail client adapters"]
     imap["IMAP / SMTP"]
     gmail["Gmail"]
     proton["Proton Mail Bridge"]
   end
 
-  subgraph calAdapters ["Calendar adapters"]
+  subgraph calAdapters ["Calendar client adapters"]
     caldav["CalDAV / iCalendar"]
     google["Google Calendar"]
   end
@@ -110,23 +110,25 @@ flowchart TB
   regia -->|"pins :vX.Y.Z"| aibizHost
 ```
 
-Regia deploys the pinned AI Biz release onto the Hetzner machine. Hermes consumes MCP. The product surface talks to Mail, Calendar, CRM, Marketing, and data abstractions. Adapters sit behind those abstractions. Mail uses IMAP/SMTP adapters, with Gmail and Proton Mail Bridge first. Calendar uses a CalDAV adapter, with Google Calendar first. CRM talks to CDB over OpenAPI. Marketing owns CGE and goes through CGE to channel adapters, with Buffer first. Data talks to DAPP over HTTP.
+Regia deploys the pinned AI Biz release onto the Hetzner machine. Hermes consumes MCP. The product surface talks to Mail client, Calendar client, CRM, Marketing, and data abstractions. Adapters sit behind those abstractions. Mail client uses IMAP/SMTP adapters, with Gmail and Proton Mail Bridge first. Calendar client uses a CalDAV adapter, with Google Calendar first. CRM talks to CDB over OpenAPI. Marketing owns CGE and goes through CGE to channel adapters, with Buffer first. Data talks to DAPP over HTTP.
 
 ## Component map
 
 Every block talks to its abstraction. Adapters sit behind that abstraction.
 
-### v1 Mail
+### v1 Mail client
 
-Provider-agnostic email client. Unified inbox. The Mail abstraction is the product model. Default integration is IMAP/SMTP.
+Provider-agnostic email client. Unified inbox. The Mail client abstraction is the product model. Default integration is IMAP/SMTP.
 
 Gmail and Proton.me are first adapters for the owner's personal instance. Gmail uses IMAP/SMTP, with the Gmail API available as an adapter where IMAP cannot cover a needed operation.
 
 Proton.me has no public mail API. The Proton adapter uses Proton Mail Bridge IMAP/SMTP. Bridge listens on loopback and requires a paid Proton plan. A Hetzner-hosted instance therefore needs an explicit Bridge placement: a sidecar on the host, or a private tunnel. That placement is an open question. Bridge is a Proton adapter constraint.
 
-### v1 Calendar
+Mail client studies [OpenWren](https://github.com/VinceGHER/openwren) for the UI and [Godwit](https://github.com/godwit-email/godwit) for AI-native mail features. Comms requires an operator UI. See [ADR 0013](../adr/0013-ai-biz-aggregator-usp.md).
 
-Provider-agnostic calendar. The Calendar abstraction is the product model. Google Calendar via CalDAV is the first adapter. Use CalDAV ([RFC 4791](https://www.rfc-editor.org/rfc/rfc4791.html)) plus iCalendar. Use the Google Calendar API only where CalDAV cannot cover booking or free-busy.
+### v1 Calendar client
+
+Provider-agnostic calendar client. The Calendar client abstraction is the product model. Google Calendar via CalDAV is the first adapter. Use CalDAV ([RFC 4791](https://www.rfc-editor.org/rfc/rfc4791.html)) plus iCalendar. Use the Google Calendar API only where CalDAV cannot cover booking or free-busy. Calendar client takes [DayOtter](https://github.com/Dayotter/dayotter) as the calendar-client inspiration.
 
 ### v1 CRM
 
@@ -146,9 +148,9 @@ AI Biz Marketing owns the public CGE product surface as the middle layer. CGE ma
 
 The same abstraction pattern applies.
 
-- Project management: a Tasks abstraction. Adapters sit behind it. Linear-like is the product shape.
-- Documentation: a Docs abstraction. Notion-like is the product shape.
-- Direct messages: a Messages abstraction, parked. Slack-like is the product shape.
+- Project management: a Tasks abstraction. Adapters sit behind it. Linear-like is the product shape. Inspiration: [Plane](https://github.com/makeplane/plane) and [Glideship](https://github.com/mickyarun/glideship).
+- Documentation: a Docs abstraction. Notion-like is the product shape. Reference: [Baalda](https://github.com/naveedharri/baalda), with [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) and [AFFiNE](https://github.com/toeverything/AFFiNE).
+- Direct messages: a Messages client abstraction under Comms. Slack-like is the product shape. Adapter inventory stays later. See [ADR 0013](../adr/0013-ai-biz-aggregator-usp.md).
 - Finance: a Finance abstraction. NoCFO via its REST API and MCP is the first finance adapter. NoCFO is proprietary, with an open API and MCP. Field mapping is later work.
 - HR: still TBD
 
@@ -194,8 +196,8 @@ The personal deploy lives on Regia. Other people can self-host the same publishe
 - OSS license ([OD-3](../docs/open-decisions.md))
 - Proton Bridge placement for the Hetzner instance ([OD-10](../docs/open-decisions.md))
 - Later CGE channel adapters beyond Buffer
-- Adapter inventory for Mail, Calendar, CRM, Marketing, and later blocks
+- Adapter inventory for Mail client, Calendar client, CRM, Marketing, and later blocks
 
 ## Acceptance
 
-Accepted on 2026-12-24. See [ADR 0008](../adr/0008-ai-biz-workspace-product.md). The GitHub slug `ai-biz` is recorded in [ADR 0009](../adr/0009-ai-biz-github-slug.md). [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md) later put the public CGE product surface in AI Biz Marketing and kept the private CGE runtime in Regia.
+Accepted on 2026-12-24. See [ADR 0008](../adr/0008-ai-biz-workspace-product.md). The GitHub slug `ai-biz` is recorded in [ADR 0009](../adr/0009-ai-biz-github-slug.md). [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md) later put the public CGE product surface in AI Biz Marketing and kept the private CGE runtime in Regia. [RFC 0003](0003-ai-biz-product-structure.md) and [ADR 0012](../adr/0012-ai-biz-product-structure.md) later grouped the workspace map into Comms, Tasks & Project Management, Marketing, CRM, and Data & Analytics. The v1 abstractions in this RFC stay. Delivery order puts Newsletters through InShort on NEXT. Mail client, Calendar client, Messages client, CRM, Data, Marketing Content, and the other remaining blocks wait in LATER. The Mail abstraction is named Mail client for now. The Calendar abstraction is named Calendar client for now. The Messages abstraction is named Messages client for now. [RFC 0004](0004-ai-biz-aggregator-usp.md) and [ADR 0013](../adr/0013-ai-biz-aggregator-usp.md) later recorded the aggregator USP, closed Messages into Comms, and required an operator UI on Comms. The historical proposal item that a UI is optional is amended for Comms by [ADR 0013](../adr/0013-ai-biz-aggregator-usp.md).

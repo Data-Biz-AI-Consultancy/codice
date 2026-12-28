@@ -84,5 +84,7 @@ This work sits outside Phases 1 through 6. The repository [ai-biz](https://githu
 - Add a LICENSE when [OD-3](open-decisions.md) chooses the license
 - Regia deploys the personal instance on Hetzner from a pinned `:vX.Y.Z` image
 - Marketing owns the public CGE product surface inside AI Biz. Private CGE runtime stays in Regia. Buffer stays a channel adapter behind CGE. See [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md)
+- The operator-facing map is Comms, Tasks & Project Management, Marketing, CRM, and Data & Analytics. See [ADR 0012](../adr/0012-ai-biz-product-structure.md). The USP is the AI-native aggregator for all business functions. Messages client joins Comms. Comms requires an operator UI. See [ADR 0013](../adr/0013-ai-biz-aggregator-usp.md)
+- Delivery order puts Newsletters through InShort on NEXT. Mail client, Calendar client, Messages client, CRM, Data, Marketing Content, and the other remaining runtime work wait in LATER
 
 Success criterion: AI Biz publishes staging and production images, the public CGE product surface lives in AI Biz Marketing as markdown, and Regia can pin and deploy a release.

@@ -14,7 +14,7 @@ RFCs are proposed changes to the Data Biz code: architecture, contracts, repo cl
 3. If accepted, add or update an ADR and the affected docs.
 4. If rejected, close the RFC and leave the current ADRs unchanged.
 
-Accepted decisions move to [`adr/`](../adr/). [ADR 0006](../adr/0006-nexus-operator-monolith.md) records that Regia is the private operator monolith. [ADR 0007](../adr/0007-regia-operator-monolith-name.md) records the name and the GitHub slug `Regia`. [ADR 0008](../adr/0008-ai-biz-workspace-product.md) records AI Biz as a workspace Product. [ADR 0009](../adr/0009-ai-biz-github-slug.md) records the GitHub slug `ai-biz`. [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md) records that InShort is a publish-only product and that Regia hosts the instance. [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md) records that the public CGE product surface is AI Biz Marketing and that private CGE runtime stays in Regia.
+Accepted decisions move to [`adr/`](../adr/). [ADR 0006](../adr/0006-nexus-operator-monolith.md) records that Regia is the private operator monolith. [ADR 0007](../adr/0007-regia-operator-monolith-name.md) records the name and the GitHub slug `Regia`. [ADR 0008](../adr/0008-ai-biz-workspace-product.md) records AI Biz as a workspace Product. [ADR 0009](../adr/0009-ai-biz-github-slug.md) records the GitHub slug `ai-biz`. [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md) records that InShort is a publish-only product and that Regia hosts the instance. [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md) records that the public CGE product surface is AI Biz Marketing and that private CGE runtime stays in Regia. [ADR 0012](../adr/0012-ai-biz-product-structure.md) records the AI Biz product structure: Comms, Tasks & Project Management, Marketing, CRM, and Data & Analytics. [ADR 0013](../adr/0013-ai-biz-aggregator-usp.md) records the aggregator USP and that Messages client joins Comms.
 
 ## RFC index
 
@@ -22,3 +22,5 @@ Accepted decisions move to [`adr/`](../adr/). [ADR 0006](../adr/0006-nexus-opera
 |---|---|---|
 | [0001](0001-nexus-rename-regia.md) | Name the operator monolith Regia | Accepted |
 | [0002](0002-ai-biz-workspace.md) | Propose the AI-first workspace product AI Biz | Accepted |
+| [0003](0003-ai-biz-product-structure.md) | Group the AI Biz workspace map | Accepted |
+| [0004](0004-ai-biz-aggregator-usp.md) | Make AI Biz the AI-native aggregator for business functions | Accepted |

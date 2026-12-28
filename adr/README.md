@@ -15,3 +15,5 @@ Locked decisions live here. Open questions live in [docs/open-decisions.md](../d
 | [0009](0009-ai-biz-github-slug.md) | The AI Biz GitHub slug is ai-biz | Accepted |
 | [0010](0010-inshort-publish-and-regia-host.md) | InShort is publish-only; Regia hosts the instance | Accepted |
 | [0011](0011-cge-to-ai-biz-marketing.md) | CGE product surface is AI Biz Marketing; private runtime stays in Regia | Accepted |
+| [0012](0012-ai-biz-product-structure.md) | AI Biz product structure is Comms, Tasks and Project Management, Marketing, CRM, and Data and Analytics | Accepted |
+| [0013](0013-ai-biz-aggregator-usp.md) | AI Biz is the AI-native aggregator for business functions; Messages client joins Comms | Accepted |
