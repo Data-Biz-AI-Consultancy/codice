@@ -154,7 +154,7 @@ The same abstraction pattern applies.
 
 ## Repo and deploy
 
-The product repository is [Data-Biz-AI-Consultancy/ai-biz](https://github.com/Data-Biz-AI-Consultancy/ai-biz). It stays private until a LICENSE is added.
+The product repository is [Data-Biz-AI-Consultancy/ai-biz](https://github.com/Data-Biz-AI-Consultancy/ai-biz). It is public. A LICENSE is still required; [OD-3](../docs/open-decisions.md) stays open.
 
 Follow the [CI/CD contract](../docs/ci-cd-contract.md):
 

@@ -2,6 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-12-24
+- Amended: 2026-12-28 to record current GitHub visibility
 - Related: [ADR 0008](0008-ai-biz-workspace-product.md), [RFC 0002](../rfc/0002-ai-biz-workspace.md), [OD-9](../docs/open-decisions.md)
 
 ## Context
@@ -13,7 +14,7 @@
 - The product name remains **AI Biz**.
 - The GitHub slug is `ai-biz`.
 - The repository is [Data-Biz-AI-Consultancy/ai-biz](https://github.com/Data-Biz-AI-Consultancy/ai-biz).
-- The repository stays private until a LICENSE is added. The license still follows [OD-3](../docs/open-decisions.md).
+- The repository is public. A LICENSE is still required. The license still follows [OD-3](../docs/open-decisions.md).
 
 ## Consequences
 

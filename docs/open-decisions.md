@@ -5,7 +5,7 @@ These items were left TBD on 2026-12-23. Do not treat a guess in another repo as
 | ID | Decision | Options / notes |
 |---|---|---|
 | OD-1 | Den repo name | `Den` or `The-Den` |
-| OD-3 | Default OSS license | TBD before visibility changes. Org default stays open. InShort license is MIT and does not close this default. See [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md) |
+| OD-3 | Default OSS license | TBD. Org default stays open. The `ai-biz` repository is already public and still needs a LICENSE. InShort license is MIT and does not close this default. See [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md) |
 | OD-4 | Hosted DAPP placement | Hetzner also runs DAPP, or DAPP lives only on Den |
 | OD-5 | `skills` visibility | Private at first, or public for non-secret operator skills |
 | OD-6 | OSS timing for current private products | Deferred for remaining current private products. InShort MIT license is decided. The InShort GitHub visibility flip is a later operator step. See [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md) |

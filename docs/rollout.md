@@ -78,10 +78,10 @@ Success criterion: shared operator skills have one home, and product runbooks st
 
 ## Later — AI Biz workspace product
 
-This work sits outside Phases 1 through 6. The repository [ai-biz](https://github.com/Data-Biz-AI-Consultancy/ai-biz) exists and stays private until a LICENSE is added.
+This work sits outside Phases 1 through 6. The repository [ai-biz](https://github.com/Data-Biz-AI-Consultancy/ai-biz) exists and is public. A LICENSE is still required; [OD-3](open-decisions.md) stays open.
 
 - Follow the product CI/CD contract from day one
-- Make the repository public after [OD-3](open-decisions.md) chooses the license
+- Add a LICENSE when [OD-3](open-decisions.md) chooses the license
 - Regia deploys the personal instance on Hetzner from a pinned `:vX.Y.Z` image
 - Marketing owns the public CGE product surface inside AI Biz. Private CGE runtime stays in Regia. Buffer stays a channel adapter behind CGE. See [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md)
 

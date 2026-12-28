@@ -2,14 +2,14 @@
 
 - Status: Accepted
 - Date: 2026-12-24
-- Amended: 2026-12-24
+- Amended: 2026-12-24; 2026-12-28 to record current GitHub visibility
 - Related: [ADR 0001](0001-repo-classes.md), [ADR 0006](0006-nexus-operator-monolith.md), [ADR 0007](0007-regia-operator-monolith-name.md), [ADR 0008](0008-ai-biz-workspace-product.md), [ADR 0009](0009-ai-biz-github-slug.md), [RFC 0002](../rfc/0002-ai-biz-workspace.md), [OD-3](../docs/open-decisions.md), [OD-8](../docs/open-decisions.md)
 
 ## Context
 
 [ADR 0006](0006-nexus-operator-monolith.md) kept CGE inside the private operator monolith as middleware between Hermes and Buffer. [ADR 0008](0008-ai-biz-workspace-product.md) then made AI Biz the workspace Product, with Marketing talking to CGE as an external Regia extension. [OD-8](../docs/open-decisions.md) recorded that placement.
 
-Reusable workspace-product documentation belongs in AI Biz, including the public CGE product surface. Whatever stays in Regia is private and proprietary to Data Biz. Operator JSON, personas, brand prompts, CRM lead prompts, and almost all non-markdown stay in Regia. Reusable public product documentation lives in AI Biz as markdown. Satellite products keep their own reusable code: CDB specs stay with `cdb`, the data plane stays in DAPP, and the newsletter stays in InShort. AI Biz is the home for reusable workspace-product documentation, not a dump of operator runtime files. AI Biz remains private until a LICENSE is added. See [OD-3](../docs/open-decisions.md). The visibility flip is a later operator step.
+Reusable workspace-product documentation belongs in AI Biz, including the public CGE product surface. Whatever stays in Regia is private and proprietary to Data Biz. Operator JSON, personas, brand prompts, CRM lead prompts, and almost all non-markdown stay in Regia. Reusable public product documentation lives in AI Biz as markdown. Satellite products keep their own reusable code: CDB specs stay with `cdb`, the data plane stays in DAPP, and the newsletter stays in InShort. AI Biz is the home for reusable workspace-product documentation, not a dump of operator runtime files. The AI Biz repository is public. A LICENSE is still required. See [OD-3](../docs/open-decisions.md).
 
 The first landing of this ADR moved CGE workflow JSON, the Giusy persona, brand prompts, and CRM lead prompts into AI Biz. Those files are operator-specific and stay private.
 
@@ -22,7 +22,7 @@ The first landing of this ADR moved CGE workflow JSON, the Giusy persona, brand 
 - Almost all non-markdown stays in Regia. AI Biz public reuse is markdown product documentation.
 - Regia stays the private operator monolith. It keeps GitOps, n8n, secrets, Hetzner deploy of the operator stack and hosted product instances, and the private CGE runtime.
 - Later, AI Biz may expose CGE over HTTP or MCP without publishing those private operator files. Until that surface exists, Regia n8n remains the CGE runtime.
-- AI Biz stays private until [OD-3](../docs/open-decisions.md) closes and a LICENSE is added. Public reuse is the destination. The visibility flip stays later.
+- The AI Biz repository is public. A LICENSE is still required when [OD-3](../docs/open-decisions.md) closes. Public reuse is the destination.
 - CDB, DAPP, and InShort stay in their current classes. Their reusable code stays in those product repos.
 
 ## Consequences
