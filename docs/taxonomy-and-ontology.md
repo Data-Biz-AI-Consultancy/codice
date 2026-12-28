@@ -28,7 +28,7 @@ flowchart TB
   nodes --> den["Den"]
 
   products --> dataPlane["Data plane: DAPP"]
-  products --> workspace["Workspace: AI Biz, Marketing CGE product docs"]
+  products --> workspace["Workspace: AI Biz, Comms / Tasks and Project Management / Marketing / CRM / Data and Analytics"]
   products --> crm["CRM: cdb, cdb-hub"]
   products --> agentFacing["Agent-facing: InShort, LM-Artifacts"]
   products --> stale["Older / stale: ravioli, MeetingMinds, famiglia-core, lead-enricher, cdb-lineage-sync"]
@@ -44,7 +44,7 @@ flowchart TB
 ```
 
 - **Nodes** own where things run: La Passione (Hermes agents + agent CI/CD), Regia (private operator monolith), Den (private-machine GitOps; not created yet).
-- **Products** own what gets built. Headless-first. They publish GHCR images and do not deploy themselves. AI Biz is the workspace Product in `ai-biz`. Marketing owns the public CGE product surface. InShort stays a satellite product. The locked target is that Regia deploys the hosted instance from pinned GHCR images. See [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md) and [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md).
+- **Products** own what gets built. Headless-first. They publish GHCR images and do not deploy themselves. AI Biz is the workspace Product in `ai-biz`. The USP is the AI-native aggregator for all business functions. The operator-facing map is Comms, Tasks & Project Management, Marketing, CRM, and Data & Analytics. Comms requires an operator UI. Marketing owns the public CGE product surface. InShort stays a satellite product and is the first Newsletters adapter. MeetingMinds stays a satellite product. It is a meeting extension, at most of Google Meet, and is not a Meetings product. The locked target is that Regia deploys the hosted InShort instance from pinned GHCR images. See [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md), [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md), [ADR 0012](../adr/0012-ai-biz-product-structure.md), and [ADR 0013](../adr/0013-ai-biz-aggregator-usp.md).
 - **Utils** own shared knowledge: this `codice` repo, later `skills`.
 - **Other** holds the consultancy site, docs hosting, demo, stubs, and archived leftovers.
 
