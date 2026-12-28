@@ -58,7 +58,7 @@ The API image alone is not the stack. DAPP, for example, also needs SeaweedFS or
 
 ### License
 
-Add a LICENSE before any visibility change. Default OSS license is still TBD ([OD-3](open-decisions.md)). InShort OSS license is MIT. See [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md). The InShort GitHub visibility flip is a later operator step.
+Add a LICENSE before any visibility change. Default OSS license is still TBD ([OD-3](open-decisions.md)). The `ai-biz` repository is already public and still needs a LICENSE. InShort OSS license is MIT. See [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md). The InShort GitHub visibility flip is a later operator step.
 
 ## Utils repos
 
