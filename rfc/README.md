@@ -25,3 +25,4 @@ Accepted decisions move to [`adr/`](../adr/). [ADR 0006](../adr/0006-nexus-opera
 | [0003](0003-ai-biz-product-structure.md) | Group the AI Biz workspace map | Accepted |
 | [0004](0004-ai-biz-aggregator-usp.md) | Make AI Biz the AI-native aggregator for business functions | Accepted |
 | [0005](0005-opencloud-cloud-drive.md) | Treat OpenCloud as the Cloud Drive | Accepted |
+| [0006](0006-inshort-horizon-reference.md) | Record Horizon as an InShort reference | Proposed |
