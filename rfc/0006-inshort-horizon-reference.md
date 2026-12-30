@@ -1,4 +1,4 @@
-# RFC 0006: Study Horizon as a candidate base for InShort
+# RFC 0006: Record Horizon as an InShort reference
 
 - Status: Proposed
 - Date: 2026-12-30
@@ -6,7 +6,7 @@
 
 ## Summary
 
-Propose that [Horizon](https://github.com/Thysrael/Horizon) is the product-direction study for InShort. After a local run on 2026-12-30, the owner said Horizon does not work the way they like, and that it is good inspiration. The likely next step is to fork Horizon or use it as the base to build InShort on. This RFC records that study and leaves the implementation base open.
+Propose that [Horizon](https://github.com/Thysrael/Horizon) is a reference for later InShort work. After a local run on 2026-12-30, the owner said Horizon does not work the way they want InShort to be. It remains a strong reference for multi-source collection, ranking, story merge, background, and briefing output. This RFC does not accept a Horizon fork or rebuild.
 
 ## Context
 
@@ -14,7 +14,7 @@ InShort today is an agent-first newsletter ingest product. One Postgres database
 
 Horizon is an MIT-licensed AI news radar. The maintained upstream is [Thysrael/Horizon](https://github.com/Thysrael/Horizon). A local evaluation used that upstream, not a stale mirror. Horizon is a scheduled CLI batch pipeline: fetch configured sources, merge duplicate URLs, score with an LLM, select a digest, enrich kept items, and write a Markdown briefing. Persistence is files under `data/`. There is no article store, preference queue, or agent HTTP API.
 
-The owner reviewed that local briefing and said it does not work the way they like. Horizon remains good inspiration for multi-source collection, ranking, story merge, background, and briefing output. Current InShort is a persistent agent-first queue with triage. Whether InShort keeps that codebase or rebuilds on Horizon stays [OD-17](../docs/open-decisions.md).
+The owner reviewed that local briefing and a later architecture crawl. Horizon sketches a useful briefing loop. The preferred InShort workflow stays a persistent agent-first queue with triage. InShort keeps its own product contract. Later borrowing of Horizon patterns stays [OD-17](../docs/open-decisions.md).
 
 Locked constraints stay in force while this RFC is open:
 
@@ -25,17 +25,16 @@ Locked constraints stay in force while this RFC is open:
 
 ## Proposal
 
-If this RFC is accepted as a study record:
+If this RFC is accepted as a reference record:
 
-1. Record Horizon as the InShort product-direction study. See [Thysrael/Horizon](https://github.com/Thysrael/Horizon).
+1. Record Horizon as an InShort reference. See [Thysrael/Horizon](https://github.com/Thysrael/Horizon).
 2. Keep the current InShort runtime, schema, images, and [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md) contract until [OD-17](../docs/open-decisions.md) closes.
-3. Open [OD-17](../docs/open-decisions.md) for the InShort implementation base:
-   - fork Horizon and rebuild the InShort product contract on that fork
-   - use Horizon as the base and build InShort on top of it
+3. Open [OD-17](../docs/open-decisions.md) for later use of Horizon:
    - keep the current InShort codebase and borrow Horizon patterns
+   - fork Horizon and rebuild the InShort product contract on that fork
    - vendor selected Horizon pipeline stages into InShort without a long-lived fork
-4. Treat "Horizon as the base image" as a candidate starting codebase. Do not change the InShort GHCR image names or publish contract in this RFC.
-5. Keep Horizon out of Regia, AI Biz, and codice as a Data Biz runtime. A later accepted base still lives in the InShort product repo.
+4. Treat Horizon as a reference codebase. Do not change the InShort GHCR image names or publish contract in this RFC.
+5. Keep Horizon out of Regia, AI Biz, and codice as a Data Biz runtime. A later accepted borrow still lives in the InShort product repo.
 
 ## Out of scope
 
@@ -48,4 +47,4 @@ If this RFC is accepted as a study record:
 
 ## Acceptance
 
-This RFC stays proposed until the owner accepts or rejects it. Acceptance of the study does not close [OD-17](../docs/open-decisions.md). A later ADR records the chosen InShort base.
+This RFC stays proposed until the owner accepts or rejects it. Acceptance of the reference record does not close [OD-17](../docs/open-decisions.md). A later ADR records how InShort uses Horizon.
