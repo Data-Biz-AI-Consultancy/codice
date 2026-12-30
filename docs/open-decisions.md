@@ -13,6 +13,7 @@ These items were left TBD on 2026-12-23. Do not treat a guess in another repo as
 | OD-12 | Whether AI Biz Comms writes CRM Leads | Mail client already may write contacts, companies, and activities. Leads from Comms stay undecided |
 | OD-15 | OpenCloud host, deploy ownership, and runtime pin | Cloud Drive is OpenCloud. See [ADR 0014](../adr/0014-opencloud-cloud-drive.md). Host, controller, reverse proxy, backup, and image or source pin stay undecided |
 | OD-16 | Document and office editor solution | Deferred. OpenCloud is the Cloud Drive. Docs stay the later AI Biz Notion-like block. The editor, office suite, and live-collab tool stay undecided. See [ADR 0014](../adr/0014-opencloud-cloud-drive.md) |
+| OD-17 | Later InShort use of Horizon | Open. [Horizon](https://github.com/Thysrael/Horizon) is a reference. The 2026-12-30 evaluation prefers the current InShort agent-first queue. Options if later work expands scope: keep the current InShort codebase and borrow Horizon patterns; fork Horizon and rebuild the InShort contract on that fork; or vendor selected Horizon pipeline stages into InShort. Current schema, API, and GHCR contract stay until this closes. See [RFC 0006](../rfc/0006-inshort-horizon-reference.md) and [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md) |
 
 ## Closed
 
