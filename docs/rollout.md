@@ -86,6 +86,7 @@ This work sits outside Phases 1 through 6. The repository [ai-biz](https://githu
 - Marketing owns the public CGE product surface inside AI Biz. Private CGE runtime stays in Regia. Buffer stays a channel adapter behind CGE. See [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md)
 - The operator-facing map is Comms, Tasks & Project Management, Marketing, CRM, and Data & Analytics. See [ADR 0012](../adr/0012-ai-biz-product-structure.md). The USP is the AI-native aggregator for all business functions. Messages client joins Comms. Comms requires an operator UI. See [ADR 0013](../adr/0013-ai-biz-aggregator-usp.md)
 - Delivery order puts Newsletters through InShort on NEXT. Mail client, Calendar client, Messages client, CRM, Data, Marketing Content, and the other remaining runtime work wait in LATER
+- When Tasks lands, Linear API ticket pull is the proposed first adapter. Plane stays a reference. Later borrowing of Plane code or UI stays [OD-18](open-decisions.md). See [RFC 0007](../rfc/0007-ai-biz-tasks-linear-plane.md)
 - [OpenCloud](https://github.com/opencloud-eu/opencloud) is the Cloud Drive. Document and office editor solutions stay later. Host and deploy ownership stay [OD-15](open-decisions.md). See [ADR 0014](../adr/0014-opencloud-cloud-drive.md)
 
 Success criterion: AI Biz publishes staging and production images, the public CGE product surface lives in AI Biz Marketing as markdown, and Regia can pin and deploy a release.
