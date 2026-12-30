@@ -106,6 +106,8 @@ Read both in [`docs/taxonomy-and-ontology.md`](docs/taxonomy-and-ontology.md).
 | [rfc/](rfc/) | Proposed changes |
 | [adr/](adr/) | Locked decisions |
 
+[ADR 0014](adr/0014-opencloud-cloud-drive.md) records OpenCloud as the Cloud Drive. Document solutions, host, and deploy stay later. See [OD-15](docs/open-decisions.md) and [OD-16](docs/open-decisions.md).
+
 ## Repo classes
 
 - **Private nodes:** `la-passione`, `Regia`, `Den` (to be created)

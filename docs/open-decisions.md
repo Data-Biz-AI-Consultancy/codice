@@ -11,6 +11,8 @@ These items were left TBD on 2026-12-23. Do not treat a guess in another repo as
 | OD-6 | OSS timing for current private products | Deferred for remaining current private products. InShort MIT license is decided. The InShort GitHub visibility flip is a later operator step. See [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md) |
 | OD-10 | Proton Mail Bridge placement for the Hetzner AI Biz instance | Sidecar on the Hetzner host, or a private tunnel to a Bridge that stays on loopback |
 | OD-12 | Whether AI Biz Comms writes CRM Leads | Mail client already may write contacts, companies, and activities. Leads from Comms stay undecided |
+| OD-15 | OpenCloud host, deploy ownership, and runtime pin | Cloud Drive is OpenCloud. See [ADR 0014](../adr/0014-opencloud-cloud-drive.md). Host, controller, reverse proxy, backup, and image or source pin stay undecided |
+| OD-16 | Document and office editor solution | Deferred. OpenCloud is the Cloud Drive. Docs stay the later AI Biz Notion-like block. The editor, office suite, and live-collab tool stay undecided. See [ADR 0014](../adr/0014-opencloud-cloud-drive.md) |
 
 ## Closed
 
