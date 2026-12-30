@@ -106,6 +106,7 @@ Read both in [`docs/taxonomy-and-ontology.md`](docs/taxonomy-and-ontology.md).
 | [rfc/](rfc/) | Proposed changes |
 | [adr/](adr/) | Locked decisions |
 | [rfc/0006-inshort-horizon-reference.md](rfc/0006-inshort-horizon-reference.md) | Proposed Horizon reference for InShort. Later borrowing stays [OD-17](docs/open-decisions.md) |
+| [rfc/0007-ai-biz-tasks-linear-plane.md](rfc/0007-ai-biz-tasks-linear-plane.md) | Proposed Linear API ticket pull as the first Tasks adapter. Later Plane borrowing stays [OD-18](docs/open-decisions.md) |
 
 [ADR 0014](adr/0014-opencloud-cloud-drive.md) records OpenCloud as the Cloud Drive. Document solutions, host, and deploy stay later. See [OD-15](docs/open-decisions.md) and [OD-16](docs/open-decisions.md).
 
