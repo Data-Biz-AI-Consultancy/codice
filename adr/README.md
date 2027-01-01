@@ -18,3 +18,4 @@ Locked decisions live here. Open questions live in [docs/open-decisions.md](../d
 | [0012](0012-ai-biz-product-structure.md) | AI Biz product structure is Comms, Tasks and Project Management, Marketing, CRM, and Data and Analytics | Accepted |
 | [0013](0013-ai-biz-aggregator-usp.md) | AI Biz is the AI-native aggregator for business functions; Messages client joins Comms | Accepted |
 | [0014](0014-opencloud-cloud-drive.md) | OpenCloud is the Cloud Drive; document solutions stay later | Accepted |
+| [0015](0015-openpencil-diagram-boards.md) | OpenPencil is the diagram and whiteboard tool; deploy stays later | Accepted |
