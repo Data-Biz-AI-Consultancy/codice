@@ -88,6 +88,6 @@ This work sits outside Phases 1 through 6. The repository [ai-biz](https://githu
 - Delivery order puts Newsletters through InShort on NEXT. Mail client, Calendar client, Messages client, CRM, Data, Marketing Content, and the other remaining runtime work wait in LATER
 - When Tasks lands, Linear API ticket pull is the proposed first adapter. Plane stays a reference. Later borrowing of Plane code or UI stays [OD-18](open-decisions.md). See [RFC 0007](../rfc/0007-ai-biz-tasks-linear-plane.md)
 - [OpenCloud](https://github.com/opencloud-eu/opencloud) is the Cloud Drive. Document and office editor solutions stay later. Host and deploy ownership stay [OD-15](open-decisions.md). See [ADR 0014](../adr/0014-opencloud-cloud-drive.md)
-- [OpenPencil](https://github.com/open-pencil/open-pencil) is the diagram and whiteboard tool. Document and office editor solutions stay later. Hetzner hostname, reverse proxy, image pin, and backup stay [OD-19](open-decisions.md). See [ADR 0015](../adr/0015-openpencil-diagram-boards.md)
+- [OpenPencil](https://github.com/open-pencil/open-pencil) is the diagram and whiteboard tool. Document and office editor solutions stay later. Regia hosts it on the Hetzner CX33 box. See [ADR 0015](../adr/0015-openpencil-diagram-boards.md) and [ADR 0016](../adr/0016-openpencil-regia-host.md)
 
 Success criterion: AI Biz publishes staging and production images, the public CGE product surface lives in AI Biz Marketing as markdown, and Regia can pin and deploy a release.

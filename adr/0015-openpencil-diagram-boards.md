@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2027-01-01
-- Related: [RFC 0008](../rfc/0008-openpencil-diagram-boards.md), [ADR 0012](0012-ai-biz-product-structure.md), [ADR 0014](0014-opencloud-cloud-drive.md), [OD-16](../docs/open-decisions.md), [OD-19](../docs/open-decisions.md)
+- Related: [RFC 0008](../rfc/0008-openpencil-diagram-boards.md), [ADR 0012](0012-ai-biz-product-structure.md), [ADR 0014](0014-opencloud-cloud-drive.md), [ADR 0016](0016-openpencil-regia-host.md), [OD-16](../docs/open-decisions.md), [OD-19](../docs/open-decisions.md)
 
 ## Context
 
@@ -22,13 +22,13 @@ Penpot was the other local trial and was rejected for this job. Excalidraw and d
 - Penpot is not the chosen whiteboard. Excalidraw and draw.io stay evaluated alternatives.
 - Document and office editor solutions stay later. [OD-16](../docs/open-decisions.md) holds that choice.
 - The AI Biz product map stays Comms, Tasks & Project Management, Marketing, CRM, and Data & Analytics. See [ADR 0012](0012-ai-biz-product-structure.md). Docs stay the later Notion-like block. This ADR does not add a Design or Boards abstraction to AI Biz.
-- The owner intends to launch OpenPencil on the Hetzner machine in a later change. Hostname, reverse proxy, image pin, backup, and the remaining deploy contract stay open as [OD-19](../docs/open-decisions.md). This ADR does not deploy OpenPencil.
+- The owner intends to launch OpenPencil on the Hetzner machine. Hostname, reverse proxy, image pin, backup, and deploy ownership are locked in [ADR 0016](0016-openpencil-regia-host.md). This ADR does not deploy OpenPencil.
 
 ## Consequences
 
 - Diagram and board work can point at OpenPencil without deploying it, choosing a hostname, or adding an AI Biz Design block.
 - AI Biz Docs work stays LATER and stays behind the Docs abstraction.
-- A later change is required to place OpenPencil on Hetzner, pin a Cloud image, or close [OD-19](../docs/open-decisions.md).
+- [ADR 0016](0016-openpencil-regia-host.md) places OpenPencil on the Regia Hetzner box and closes [OD-19](../docs/open-decisions.md).
 - Backups and restore, when OpenPencil is deployed, must keep board files and the Cloud metadata stored beside those files.
 
 ## Status of related docs
