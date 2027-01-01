@@ -36,7 +36,7 @@ Success criterion: Den can redeploy current DAPP without the DAPP repo owning de
 - Stop absorbing satellite products into Regia
 - Update n8n callers to current DAPP routes (`POST /run/ingest`, `POST /run/transform`, lake memory APIs)
 - Point hosted n8n at the DAPP URL that actually exists after the host split
-- GitHub repository slug is `Regia`, formerly `nexus`. Leave `jager_*` runtime names and hostname `nexus.databizaitech.com` until the production cutover
+- GitHub repository slug is `Regia`, formerly `nexus`. Leave `jager_*` runtime names until the later runtime cutover. The live n8n hostname is `n8n.databizaitech.com`. See [ADR 0017](../adr/0017-n8n-public-hostname.md)
 - Remove stale DAPP/CDB deploy docs and the CDB dispatch to `Jager-Deployment`
 
 Success criterion: Regia owns the private operator stack and the private CGE runtime, AI Biz Marketing holds the public CGE product surface, satellite products stay separate, and n8n talks to the current DAPP API.
@@ -63,7 +63,7 @@ The InShort contract is locked. See [ADR 0010](../adr/0010-inshort-publish-and-r
 - CAX11 is retired after cutover
 - Later: ravioli, MeetingMinds, LICENSE pass for remaining products, GHCR namespace move into the org
 - OSS visibility changes for remaining current private products only after the later cleanup decision
-- Runtime `jager_*` names and hostname `nexus.databizaitech.com` stay until the later production cutover
+- Runtime `jager_*` names stay until the later production cutover. The live n8n hostname is `n8n.databizaitech.com`. See [ADR 0017](../adr/0017-n8n-public-hostname.md)
 
 Success criterion: active products publish staging and production images; controllers pull those images. For InShort, that also means Regia pins `:vX.Y.Z` on the Fedora box and CAX11 is retired after cutover.
 

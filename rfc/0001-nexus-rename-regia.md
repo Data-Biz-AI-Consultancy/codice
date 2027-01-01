@@ -62,4 +62,4 @@ Until that cutover, docs may mention Nexus and Jager as continuity names.
 
 ## Acceptance
 
-Accepted on 2026-12-23. See [ADR 0007](../adr/0007-regia-operator-monolith-name.md). The GitHub rename happens after those ADR updates land. On 2026-12-24 the GitHub slug casing became `Regia`.
+Accepted on 2026-12-23. See [ADR 0007](../adr/0007-regia-operator-monolith-name.md). The GitHub rename happens after those ADR updates land. On 2026-12-24 the GitHub slug casing became `Regia`. The later hostname cutover is [ADR 0017](../adr/0017-n8n-public-hostname.md): the live n8n hostname is `n8n.databizaitech.com`. GHCR, compose, and network names stay on the later runtime rename.

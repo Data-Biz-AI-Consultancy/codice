@@ -22,7 +22,7 @@
 - Images build `linux/amd64` for the Fedora host plus `linux/arm64` for OSS ARM self-host.
 - The InShort OSS license is MIT. Org-wide [OD-3](../docs/open-decisions.md) stays TBD for other repos.
 - The GitHub visibility flip is a later operator step.
-- Runtime `jager_*` names and hostname `nexus.databizaitech.com` stay until the later production cutover. See [ADR 0007](0007-regia-operator-monolith-name.md).
+- Runtime `jager_*` names stay until the later production cutover. The live n8n hostname is `n8n.databizaitech.com`. See [ADR 0017](0017-n8n-public-hostname.md).
 
 ## Consequences
 
@@ -31,4 +31,4 @@
 - [OD-11](../docs/open-decisions.md) is closed: the InShort product license is MIT. [OD-3](../docs/open-decisions.md) stays open for the org default.
 - [OD-6](../docs/open-decisions.md) stays open for remaining current private products. The InShort GitHub visibility flip stays a later operator step.
 - LM-Artifacts still needs CI before it can be controller-deployed. That gap stays on [ADR 0003](0003-product-image-contract.md).
-- Docs may still mention Jager continuity names and `nexus.databizaitech.com` until the runtime cutover.
+- Docs may still mention Jager continuity names until the runtime cutover. The live n8n hostname is `n8n.databizaitech.com`.

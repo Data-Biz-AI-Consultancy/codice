@@ -7,7 +7,7 @@ Review date: **2026-12-23**. Visibility is the current GitHub visibility, not th
 | Repo | Visibility | Role |
 |---|---|---|
 | [la-passione](https://github.com/Data-Biz-AI-Consultancy/la-passione) | private | Hermes agents and agent CI/CD |
-| [Regia](https://github.com/Data-Biz-AI-Consultancy/Regia) | private | Private operator monolith and Hetzner deploy. Formerly `nexus`. Owns n8n, operator deploy, hosted OpenPencil, and the private CGE runtime. See [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md) and [ADR 0016](../adr/0016-openpencil-regia-host.md). |
+| [Regia](https://github.com/Data-Biz-AI-Consultancy/Regia) | private | Private operator monolith and Hetzner deploy. Formerly `nexus`. Owns n8n, operator deploy, hosted OpenPencil, and the private CGE runtime. Live n8n hostname: `n8n.databizaitech.com`. See [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md), [ADR 0016](../adr/0016-openpencil-regia-host.md), and [ADR 0017](../adr/0017-n8n-public-hostname.md). |
 | Den | not created | Private-machine GitOps controller |
 
 ## Utils
