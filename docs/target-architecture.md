@@ -173,7 +173,7 @@ flowchart LR
   cge -->|publish or queue| buffer
 ```
 
-Target placement is a bigger Hetzner machine. That machine is not standing yet. Today Regia still runs on the current Hetzner 4GB Fedora box (runner `hetzner-fsn1`), and it still mixes n8n product code, leftover `jager_*` names, a stale DAPP deploy path, and CDB leftovers. Private CGE runtime stays in Regia n8n until AI Biz exposes CGE over HTTP or MCP. See [ADR 0006](../adr/0006-nexus-operator-monolith.md) and [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md).
+Regia runs on the Hetzner CX33 Fedora box (runner `hetzner-fsn1`: 4 shared vCPU, 8 GB RAM, 80 GB NVMe). It still mixes n8n product code, leftover `jager_*` names, a stale DAPP deploy path, and CDB leftovers. Private CGE runtime stays in Regia n8n until AI Biz exposes CGE over HTTP or MCP. See [ADR 0006](../adr/0006-nexus-operator-monolith.md) and [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md).
 
 ### Den
 
@@ -193,7 +193,7 @@ Hosts are the machines that receive deploys. Ontology: **Host hosts Node**. The 
 | Node | Target host | Current note |
 |---|---|---|
 | La Passione | private Hermes host | SSH deploy to a private Linux host. Hostname is not documented. |
-| Regia | Hetzner machine(s) | Target is a bigger Hetzner machine. Current runner `hetzner-fsn1` is on the 4GB Fedora box. Locked InShort host after cutover is this current Fedora x64 box. See [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md). |
+| Regia | Hetzner CX33 | Runner `hetzner-fsn1` is on the CX33 Fedora box. Locked InShort host is this Fedora x64 box. See [ADR 0010](../adr/0010-inshort-publish-and-regia-host.md). OpenPencil host: [ADR 0016](../adr/0016-openpencil-regia-host.md). |
 | Den | private machine(s) | Not created yet. Current closest target is DAPP runner `fedora`. |
 
 DAPP placement is controller-chosen / TBD. Open decision [OD-4](open-decisions.md) still asks whether Hetzner also runs a hosted DAPP instance, or DAPP lives only on Den. Until that is decided, product images stay environment-agnostic and the controller chooses the host.
@@ -255,8 +255,8 @@ AI Biz studies that suite shape. Macro stays the workspace-map inspiration. The 
 - Penpot was evaluated locally and is not the chosen whiteboard. Excalidraw and draw.io stay alternatives.
 - Document and office editor solutions stay later as [OD-16](open-decisions.md). OpenPencil does not close that choice.
 - The AI Biz product map is unchanged. Docs stay the later Notion-like block.
-- The owner intends a later Hetzner launch. Hostname, reverse proxy, image pin, backup, and the remaining deploy contract stay open as [OD-19](open-decisions.md).
-- This note does not deploy OpenPencil.
+- Regia hosts OpenPencil on the CX33 Fedora box. Caddy fronts `openpencil.databizaitech.com` and `openpencil-s3.databizaitech.com`. The Cloud image pin is `0.19.0`. Back up PostgreSQL and the SeaweedFS volume together. See [ADR 0016](../adr/0016-openpencil-regia-host.md).
+- Implementation is in Regia. The first public deploy still needs DNS, secrets, and the first administrator bootstrap.
 
 ## Source-tree rule
 

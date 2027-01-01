@@ -52,4 +52,4 @@ If this RFC is accepted:
 
 ## Acceptance
 
-Accepted on 2027-01-01. See [ADR 0015](../adr/0015-openpencil-diagram-boards.md).
+Accepted on 2027-01-01. See [ADR 0015](../adr/0015-openpencil-diagram-boards.md). Host, proxy, pin, and backup later closed in [ADR 0016](../adr/0016-openpencil-regia-host.md).
