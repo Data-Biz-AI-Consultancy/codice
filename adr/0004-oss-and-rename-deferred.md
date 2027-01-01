@@ -2,11 +2,11 @@
 
 - Status: Accepted
 - Date: 2026-12-23
-- Amended: 2026-12-23 and 2026-12-24 by [ADR 0007](0007-regia-operator-monolith-name.md); 2026-12-24 by [ADR 0010](0010-inshort-publish-and-regia-host.md)
+- Amended: 2026-12-23 and 2026-12-24 by [ADR 0007](0007-regia-operator-monolith-name.md); 2026-12-24 by [ADR 0010](0010-inshort-publish-and-regia-host.md); 2027-01-02 by [ADR 0017](0017-n8n-public-hostname.md)
 
 ## Context
 
-The long-term default is open source for non-node repos. Most current private products and licenses are not ready to change in the first migration wave. InShort is the explicit OSS exception: its license is MIT. The operator-monolith name is now decided. Runtime `jager_*` names and the live hostname still need a production cutover.
+The long-term default is open source for non-node repos. Most current private products and licenses are not ready to change in the first migration wave. InShort is the explicit OSS exception: its license is MIT. The operator-monolith name is now decided. Runtime `jager_*` names still need a later production cutover. The live n8n hostname is `n8n.databizaitech.com`. See [ADR 0017](0017-n8n-public-hostname.md).
 
 ## Decision
 
@@ -15,7 +15,8 @@ The long-term default is open source for non-node repos. Most current private pr
 - OSS-by-default still applies to new non-node repos and to that later cleanup for every other current private product.
 - The public node name is **Regia**. See [ADR 0007](0007-regia-operator-monolith-name.md).
 - The GitHub repository is `Regia`, formerly `regia` and `nexus`. See [ADR 0007](0007-regia-operator-monolith-name.md).
-- Runtime `jager_*` names, GHCR `jager`, and hostname `nexus.databizaitech.com` stay until a dedicated production cutover.
+- Runtime `jager_*` names and GHCR `jager` stay until a dedicated production cutover.
+- The live n8n hostname is `n8n.databizaitech.com`. See [ADR 0017](0017-n8n-public-hostname.md).
 
 ## Consequences
 

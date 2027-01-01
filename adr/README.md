@@ -20,3 +20,4 @@ Locked decisions live here. Open questions live in [docs/open-decisions.md](../d
 | [0014](0014-opencloud-cloud-drive.md) | OpenCloud is the Cloud Drive; document solutions stay later | Accepted |
 | [0015](0015-openpencil-diagram-boards.md) | OpenPencil is the diagram and whiteboard tool | Accepted |
 | [0016](0016-openpencil-regia-host.md) | Regia hosts OpenPencil on the Hetzner CX33 box | Accepted |
+| [0017](0017-n8n-public-hostname.md) | The live n8n hostname is n8n.databizaitech.com | Accepted |

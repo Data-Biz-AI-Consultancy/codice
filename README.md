@@ -109,7 +109,7 @@ Read both in [`docs/taxonomy-and-ontology.md`](docs/taxonomy-and-ontology.md).
 | [rfc/0007-ai-biz-tasks-linear-plane.md](rfc/0007-ai-biz-tasks-linear-plane.md) | Proposed Linear API ticket pull as the first Tasks adapter. Later Plane borrowing stays [OD-18](docs/open-decisions.md) |
 | [rfc/0008-openpencil-diagram-boards.md](rfc/0008-openpencil-diagram-boards.md) | OpenPencil as the diagram and whiteboard tool. Host contract: [ADR 0016](adr/0016-openpencil-regia-host.md) |
 
-[ADR 0014](adr/0014-opencloud-cloud-drive.md) records OpenCloud as the Cloud Drive. Document solutions, host, and deploy stay later. See [OD-15](docs/open-decisions.md) and [OD-16](docs/open-decisions.md). [ADR 0015](adr/0015-openpencil-diagram-boards.md) records OpenPencil as the diagram and whiteboard tool. [ADR 0016](adr/0016-openpencil-regia-host.md) records that Regia hosts it on the Hetzner CX33 box.
+[ADR 0014](adr/0014-opencloud-cloud-drive.md) records OpenCloud as the Cloud Drive. Document solutions, host, and deploy stay later. See [OD-15](docs/open-decisions.md) and [OD-16](docs/open-decisions.md). [ADR 0015](adr/0015-openpencil-diagram-boards.md) records OpenPencil as the diagram and whiteboard tool. [ADR 0016](adr/0016-openpencil-regia-host.md) records that Regia hosts it on the Hetzner CX33 box. [ADR 0017](adr/0017-n8n-public-hostname.md) records that the live n8n hostname is `n8n.databizaitech.com`.
 
 ## Repo classes
 

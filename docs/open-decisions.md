@@ -20,7 +20,7 @@ These items were left TBD on 2026-12-23. Do not treat a guess in another repo as
 
 | ID | Decision | Resolution |
 |---|---|---|
-| OD-2 | Operator monolith rename target | Closed: the node is named **Regia**. GitHub slug `Regia`. Runtime `jager_*` names and hostname `nexus.databizaitech.com` stay until a later production cutover. See [ADR 0007](../adr/0007-regia-operator-monolith-name.md). |
+| OD-2 | Operator monolith rename target | Closed: the node is named **Regia**. GitHub slug `Regia`. Runtime `jager_*` names stay until a later production cutover. The live n8n hostname is `n8n.databizaitech.com`. See [ADR 0007](../adr/0007-regia-operator-monolith-name.md) and [ADR 0017](../adr/0017-n8n-public-hostname.md). |
 | OD-7 | `codice` visibility | Closed: `codice` is public. It documents hosts, runners, and deploy ownership by design. See [ADR 0005](../adr/0005-codice-repo.md). |
 | OD-8 | CGE placement | Closed: the public CGE product surface is AI Biz Marketing; private CGE runtime stays in Regia. Buffer stays a channel adapter behind CGE. See [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md). |
 | OD-9 | AI Biz GitHub slug | Closed: the product name is **AI Biz**. GitHub slug `ai-biz`. Repository [Data-Biz-AI-Consultancy/ai-biz](https://github.com/Data-Biz-AI-Consultancy/ai-biz). See [ADR 0009](../adr/0009-ai-biz-github-slug.md). |

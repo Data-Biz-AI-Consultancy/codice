@@ -173,7 +173,7 @@ flowchart LR
   cge -->|publish or queue| buffer
 ```
 
-Regia runs on the Hetzner CX33 Fedora box (runner `hetzner-fsn1`: 4 shared vCPU, 8 GB RAM, 80 GB NVMe). It still mixes n8n product code, leftover `jager_*` names, a stale DAPP deploy path, and CDB leftovers. Private CGE runtime stays in Regia n8n until AI Biz exposes CGE over HTTP or MCP. See [ADR 0006](../adr/0006-nexus-operator-monolith.md) and [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md).
+Regia runs on the Hetzner CX33 Fedora box (runner `hetzner-fsn1`: 4 shared vCPU, 8 GB RAM, 80 GB NVMe). It still mixes n8n product code, leftover `jager_*` names, a stale DAPP deploy path, and CDB leftovers. Caddy fronts n8n at `n8n.databizaitech.com`. Private CGE runtime stays in Regia n8n until AI Biz exposes CGE over HTTP or MCP. See [ADR 0006](../adr/0006-nexus-operator-monolith.md), [ADR 0011](../adr/0011-cge-to-ai-biz-marketing.md), and [ADR 0017](../adr/0017-n8n-public-hostname.md).
 
 ### Den
 
